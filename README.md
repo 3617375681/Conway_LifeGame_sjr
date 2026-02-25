@@ -33,7 +33,7 @@
 
 1. 克隆仓库
 ```bash
-git clone https://github.com/yourusername/Conway_LifeGame_sjr.git
+git clone https://github.com/3617375681/Conway_LifeGame_sjr.git
 ```
 
 2. 使用 Visual Studio 打开 `LifeGame_Simple.sln`
